@@ -1,0 +1,1 @@
+Zadaniem projektu bedzie obsluga innego systemu tworzenia kontenerow wirtualizacyjnych poza Dockerem
