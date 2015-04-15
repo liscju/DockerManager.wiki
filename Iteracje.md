@@ -6,4 +6,5 @@ I iteracja(15-22 kwietnia)
 - mozliwosc obslugi start/stop maszyn wirtualnych
 
 II iteracja(22-29 kwietnia)
+- podstawowe tworzenie kontenerow ,do wyboru: system operacyjny,baza danych,serwer www
 - 
