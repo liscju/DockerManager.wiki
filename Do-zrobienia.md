@@ -1,0 +1,3 @@
+- architektura ( moze byc na wiki)
+- powinien wyswietlac blad jezeli nieudane logowanie
+- 
